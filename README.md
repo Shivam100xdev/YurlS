@@ -101,7 +101,7 @@ deployment:
 - Progress lines in the UI are a rough approximation (the backend currently
   processes everything in one request-response cycle). Streaming real
   progress would mean moving `/api/convert` to Server-Sent Events or a
-  WebSocket - noted below as a possible next step.
+  WebSocket - noted below as a possible next step plan.
 
 ## Possible next steps
 
