@@ -109,7 +109,7 @@ deployment:
 - A manual "pick the right match" step for anything Spotify couldn't match
   automatically.
 - Support for converting more than one playlist in a batch.
-- Persist a history of past conversions per user.
+- Persist a history of past conversions per users.
 
 ## Project layout
 
