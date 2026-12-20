@@ -56,7 +56,7 @@ playlist or video URL and hit **convert**.
    (or a single video's title).
 3. Each title gets cleaned up (`server/services/parser.js`) - strips things
    like "(Official Video)", "[Lyrics]", hashtags, HD/4K tags - and split into
-   an artist/track guess where the title uses the common "Artist - Track"
+   an artist/track guess where the title uses the common "Artist - Tracks"
    format.
 4. Each cleaned title is searched against the **Spotify Web API**.
 5. A new private playlist is created under your Spotify account and the
