@@ -17,7 +17,7 @@ no frameworks or build step needed.
    - Copy the **Client ID** and **Client Secret**.
    - In the app's settings, add this exact Redirect URI: `http://localhost:3000/auth/callback`
 
-## Setup
+## setup commands
 
 ```bash
 npm install
