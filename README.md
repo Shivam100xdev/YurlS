@@ -10,7 +10,7 @@ no frameworks or build step needed.
 1. **A YouTube Data API key**
    - Go to the [Google Cloud Console](https://console.cloud.google.com/), create a project (or use one you have).
    - Under *APIs & Services → Library*, enable **YouTube Data API v3**.
-   - Under *APIs & Services → Credentials*, create an **API key**. Optionally restrict it to the YouTube Data API v3 for safety.
+   - Under *APIs & Services → Credentials (auth)*, create an **API key**. Optionally restrict it to the YouTube Data API v3 for safety.
 
 2. **A Spotify app**
    - Go to the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard), create an app.
